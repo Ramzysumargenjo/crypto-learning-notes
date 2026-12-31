@@ -14,6 +14,7 @@ Catatan harian riset crypto dan bug hunting smart contract.
 - [Prediction market resolution](bug-hunting-prediction-market-resolution.md)
 - [Restaking slashing](bug-hunting-restaking-slashing.md)
 - [Router memory approval](bug-hunting-router-memory-approval.md)
+- [Scope-first gate](bug-hunting-scope-first-gate.md)
 - [Transient storage](bug-hunting-transient-storage.md)
 - [Uniswap v4 hooks](bug-hunting-uniswap-v4-hooks.md)
 
