@@ -17,6 +17,7 @@ Catatan harian riset crypto dan bug hunting smart contract.
 - [Scope-first gate](bug-hunting-scope-first-gate.md)
 - [Transient storage](bug-hunting-transient-storage.md)
 - [Uniswap v4 hooks](bug-hunting-uniswap-v4-hooks.md)
+- [Verified source & known issues](bug-hunting-verified-source-and-known-issues.md)
 
 ## Riset harian
 
