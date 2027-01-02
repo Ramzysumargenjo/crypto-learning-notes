@@ -12,6 +12,7 @@ Catatan harian riset crypto dan bug hunting smart contract.
 - [MPC threshold signing](bug-hunting-mpc-threshold-signing.md)
 - [Nonce: reuse, bias, dan durable nonce](bug-hunting-nonce.md)
 - [Prediction market resolution](bug-hunting-prediction-market-resolution.md)
+- [Rate limit: stale timestamp](bug-hunting-rate-limit-stale-timestamp.md)
 - [Restaking slashing](bug-hunting-restaking-slashing.md)
 - [Router memory approval](bug-hunting-router-memory-approval.md)
 - [Scope-first gate](bug-hunting-scope-first-gate.md)
